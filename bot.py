@@ -134,7 +134,6 @@ async def on_ready():
     print(f"Conectado como {bot.user}")
 
 
-with open("token", "r") as f:
-    TOKEN = f.read().strip()
+TOKEN = os.environ["DISCORD_TOKEN"]
 
 bot.run(TOKEN)
